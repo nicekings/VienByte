@@ -1,25 +1,27 @@
-# VienByte
+# VienByte cho Windows x64
 
-Ứng dụng tiếng Việt dành cho Windows x64 của [PremiumVNS](https://premiumvns.com/). Bạn có thể kiểm tra máy, dọn tệp, quản lý ứng dụng, tải bộ cài Office và chuẩn bị bộ cài Windows 11.
+VienByte là ứng dụng tiếng Việt của [PremiumVNS](https://premiumvns.com/) giúp bạn kiểm tra máy tính, quét lỗi Windows, xử lý tệp và quản lý ứng dụng. Bạn có thể xem từng đề xuất trước khi cho phép thay đổi.
 
-## [Tải VienByte cho Windows x64](https://github.com/nicekings/VienByte/releases/latest)
-
-Chọn một trong hai tệp đính kèm ở phần **Assets** của bản phát hành mới nhất.
+## Tải VienByte 0.4.7
 
 | Tệp | Cách dùng |
-|---|---|
-| **Setup-x64.exe** | Chạy bộ cài, sau đó mở VienByte từ menu Bắt đầu. |
-| **win-x64.zip** | Giải nén toàn bộ thư mục rồi mở **VienByte.exe**. Giữ nguyên các tệp đi kèm. |
+| --- | --- |
+| [Bộ cài EXE](https://github.com/nicekings/VienByte/releases/download/v0.4.7/VienByte-0.4.7-Setup-x64.exe) | Chọn **Portable · Dùng ngay** hoặc **Cài đặt trên máy** để có lối tắt trong menu Bắt đầu. |
+| [Bản ZIP Portable](https://github.com/nicekings/VienByte/releases/download/v0.4.7/VienByte-0.4.7-win-x64.zip) | Giải nén toàn bộ rồi mở **VienByte.exe**. Giữ các thư viện và thư mục đi kèm. |
+| [Mã SHA-256](https://github.com/nicekings/VienByte/releases/download/v0.4.7/VienByte-0.4.7-SHA256.txt) | Đối chiếu với mã của tệp đã tải trước khi mở. |
 
-Hai tệp **Source code** do GitHub tạo chỉ chứa tài liệu của kho. Mã nguồn ứng dụng được giữ riêng.
+[Bản phát hành mới nhất](https://github.com/nicekings/VienByte/releases/latest) · [Hướng dẫn và điểm mới](docs/VienByte-047.md) · [Kết quả kiểm thử](docs/Kiem-thu-047.md)
+
+Đây là bản thử nghiệm chưa ký số. Bản 0.4.7 đã được kiểm tra trên Windows 11 x64. Chưa kiểm tra trên Windows 10. Các tệp **Source code** do GitHub tạo chỉ chứa tài liệu công khai. Mã nguồn ứng dụng được giữ riêng.
 
 ## Bắt đầu
 
-- Chọn **Bảo trì nhanh** để xem những mục có thể xử lý. Duyệt lại danh sách trước khi áp dụng.
-- Trong **Ứng dụng đã cài**, nhấp đúp một ứng dụng cài thêm để xác nhận gỡ hoặc bấm chuột phải để xem các lựa chọn.
-- Vào **Công cụ hệ thống** để tải Office hoặc Windows 11. Chọn thư mục lưu trước khi tải. Bộ cài lấy từ Microsoft. Việc kích hoạt tùy thuộc giấy phép của bạn.
-- Trong **Cài đặt → Cập nhật phiên bản**, kiểm tra bản mới hoặc thay đổi tùy chọn tự kiểm tra. Bản có sẵn kho `nicekings/VienByte` dùng GitHub Releases.
+- **Gỡ ứng dụng bằng công cụ khác.** Trong **Ứng dụng đã cài**, mở nút **⋯** của ứng dụng và ghi mốc trước khi gỡ. Sau đó chọn **So sánh dấu vết** để xem những mục còn lại và đánh dấu mục cần giữ.
+- **Tìm theo triệu chứng.** Nhấn **Ctrl+K** rồi nhập “mat tieng”, “ổ C đầy” hoặc “ko gõ đc tiếng việt” để tìm công cụ liên quan.
+- **Quét máy hoặc xử lý tệp.** VienByte hỗ trợ 33 tình huống trên máy và 12 tình huống với tệp. Tại **Quét và sửa tệp**, bạn có thể chọn tối đa 50 tệp mỗi lượt.
+- **Kiểm tra thiết bị.** Mở **Tổng quan → Thông tin hệ thống → Kiểm tra chức năng** và chọn **Kiểm tra tự động** để xem 9 nhóm kết quả.
+- **Kiểm tra phiên bản.** Vào **Cài đặt → Cập nhật phiên bản → Kiểm tra ngay**. VienByte có thể cài song song nhiều phiên bản.
 
-Bản thử nghiệm chưa ký số. Hãy sao lưu dữ liệu trước khi thay đổi hệ thống. Một số thao tác không thể hoàn tác.
+Sao lưu dữ liệu quan trọng trước khi thay đổi hệ thống. Xóa vĩnh viễn, hủy lệnh in, sửa hệ thống và cài trình điều khiển không có hoàn tác tự động.
 
 [Liên hệ PremiumVNS](mailto:support@premiumvns.com)
